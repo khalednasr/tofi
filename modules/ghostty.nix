@@ -12,8 +12,6 @@
         quick-terminal-size = "66%,66%";
         quick-terminal-animation-duration = 0.3;
         keybind = [
-          "global:super+d=toggle_quick_terminal"
-
           "super+l=text:\\x1bl"
           "super+h=text:\\x1bh"
           "super+k=text:\\x1bk"
@@ -30,6 +28,7 @@
           "super+right=text:\\x1b[1;3C"
           "super+s=text:\\x1bs"
           "super+a=text:\\x1bv"
+          "super+r=text:\\x00"
 
           "super+digit_1=text:\\x1b1"
           "super+digit_2=text:\\x1b2"
