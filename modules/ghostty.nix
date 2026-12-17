@@ -4,15 +4,13 @@
       enable = true;
       package = pkgs.ghostty-bin;
       settings = {
-        font-size = 13;
+        font-size = 14;
         font-family = "Maple Mono";
         confirm-close-surface = false;
         shell-integration-features = "ssh-env,ssh-terminfo";
         quick-terminal-position = "center";
         quick-terminal-size = "66%,66%";
         quick-terminal-animation-duration = 0.3;
-        # macos-option-as-alt = "left";
-        # key-remap = "super=alt";
         keybind = [
           "super+l=text:\\x1bl"
           "super+h=text:\\x1bh"

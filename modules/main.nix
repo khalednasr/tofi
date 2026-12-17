@@ -64,7 +64,7 @@ in
 
         home.shellAliases = {
           nec = "cd ${repoDir} && nvim; cd -";
-          nrb = "darwin-rebuild switch --flake#${host} ${repoDir} --sudo";
+          nrb = "darwin-rebuild switch --flake ${repoDir}#${host} --sudo";
           ncg = "nix-collect-garbage --delete-old && nix-collect-garbage -d --sudo";
           ssh-edit = "nvim ~/.ssh/config";
         };
