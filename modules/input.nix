@@ -48,6 +48,13 @@
       0x18 : skhd -t "`"
 
       0x0A : skhd -t "^"
+
+      ctrl + alt - t : open -n -a "Ghostty"
+      ctrl + alt + cmd - t : NO_TMUX=1 ghostty
+      ctrl + alt - e : ghostty -e yazi /Users/nasrk
+
+      ctrl + alt - b : open -n -a "Vivaldi"
+      ctrl + alt - f : open -a "Finder"
     '';
   };
 }

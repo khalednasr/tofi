@@ -61,6 +61,7 @@ in
 
         programs.fish.enable = true;
         programs.fish.package = fish_pkg;
+        home.file.".hushlogin".text = "";
 
         home.shellAliases = {
           nec = "cd ${repoDir} && nvim; cd -";

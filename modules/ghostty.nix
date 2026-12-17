@@ -12,6 +12,8 @@
         quick-terminal-size = "66%,66%";
         quick-terminal-animation-duration = 0.3;
         keybind = [
+          "global:super+d=toggle_quick_terminal"
+
           "super+l=text:\\x1bl"
           "super+h=text:\\x1bh"
           "super+k=text:\\x1bk"
