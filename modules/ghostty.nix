@@ -6,6 +6,8 @@
       settings = {
         font-size = 14;
         font-family = "Maple Mono";
+        background-opacity = 0.975;
+        background-blur = 20;
         confirm-close-surface = false;
         shell-integration-features = "ssh-env,ssh-terminfo";
         quick-terminal-position = "center";
