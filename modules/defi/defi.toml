@@ -5,6 +5,11 @@ preset_column_widths = [0.5, 0.66, 1.0]
 center_focused_column = "on-overflow"
 always_center_single_column = true
 default_column_display = "normal"
+outer_top_gap = 16.0
+outer_bottom_gap = 16.0
+outer_left_gap = 24.0
+outer_right_gap = 24.0
+gaps = 24.0
 
 [decorations.borders]
 enabled = false
