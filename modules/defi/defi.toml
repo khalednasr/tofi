@@ -51,6 +51,7 @@ alt-ctrl-x = "toggle-scratchpad"
 alt-cmd-ctrl-x = "toggle-scratchpad-window"
 alt-ctrl-a = "activate-floating"
 alt-ctrl-0 = "toggle-cheatsheet"
+alt-cmd-ctrl-r = "cycle-width previous"
 
 [input]
 scroll_gestures = true
