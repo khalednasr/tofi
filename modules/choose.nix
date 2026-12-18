@@ -29,7 +29,7 @@
       in
       ''
         ctrl + alt - s : sh ${choose-ssh}
-        ctrl + alt - r : sh ${choose-tmuxp}
+        ctrl + alt - d : sh ${choose-tmuxp}
       '';
   };
 }

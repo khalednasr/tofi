@@ -1,5 +1,8 @@
 {
   flake.modules.darwin.input = { pkgs, ... }: {
+    system.defaults.trackpad.TrackpadThreeFingerVertSwipeGesture = 0;
+    system.defaults.trackpad.TrackpadThreeFingerHorizSwipeGesture = 0;
+
     system.defaults.NSGlobalDomain.KeyRepeat = 2;
     system.defaults.NSGlobalDomain.InitialKeyRepeat = 15;
     system.defaults.NSGlobalDomain."com.apple.trackpad.scaling" = 1.75;

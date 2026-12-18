@@ -1441,7 +1441,7 @@
 		<key>screenshotWatermarkPresets</key>
 		<string>[]</string>
 		<key>screenshotWatermarkStyle</key>
-		<string>{"kind":"none","color":"white","size":0.3,"rotation":0,"text":"","anchor":"bottomTrailing","opacity":0.4}</string>
+		<string>{"rotation":0,"color":"white","anchor":"bottomTrailing","size":0.3,"text":"","opacity":0.4,"kind":"none"}</string>
 		<key>scrollHorizontalEnabled</key>
 		<false/>
 		<key>scrollHorizontalModifier</key>
@@ -1519,7 +1519,7 @@
 		<key>superKeyModifiers</key>
 		<string>control+option</string>
 		<key>superKeySoloAction</key>
-		<string>escape</string>
+		<string>none</string>
 		<key>superKeySource</key>
 		<string>capsLock</string>
 		<key>supportUpdateIntroVersion</key>
