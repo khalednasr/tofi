@@ -5,13 +5,11 @@
 
     homebrew.casks = [
       "tailscale-app"
-
       "kicad"
-
+      "steam"
       "signal"
       "whatsapp"
       "microsoft-teams"
-
       "microsoft-word"
       "microsoft-excel"
       "microsoft-powerpoint"

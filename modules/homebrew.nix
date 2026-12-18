@@ -8,6 +8,15 @@
 
     homebrew.enable = true;
     homebrew.user = config.system.primaryUser;
+    homebrew.onActivation.cleanup = "zap";
+
+    homebrew.brews = [
+      "json-c"
+      "libunistring"
+      "gettext"
+      "pcre2"
+      "git"
+    ];
 
     nix-homebrew = {
       enable = true;
