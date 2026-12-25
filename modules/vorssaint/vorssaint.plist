@@ -362,7 +362,7 @@
 		<key>featureAvailable.spacesOrder</key>
 		<false/>
 		<key>featureAvailable.superKey</key>
-		<true/>
+		<false/>
 		<key>featureAvailable.switcher</key>
 		<false/>
 		<key>featureAvailable.textSnippets</key>
@@ -1441,7 +1441,7 @@
 		<key>screenshotWatermarkPresets</key>
 		<string>[]</string>
 		<key>screenshotWatermarkStyle</key>
-		<string>{"size":0.3,"color":"white","rotation":0,"opacity":0.4,"anchor":"bottomTrailing","kind":"none","text":""}</string>
+		<string>{"anchor":"bottomTrailing","color":"white","text":"","opacity":0.4,"size":0.3,"rotation":0,"kind":"none"}</string>
 		<key>scrollHorizontalEnabled</key>
 		<false/>
 		<key>scrollHorizontalModifier</key>

@@ -1,61 +1,35 @@
-disabled_keys = ["mod-cmd-down", "mod-cmd-end", "mod-cmd-home", "mod-cmd-left", "mod-cmd-pagedown", "mod-cmd-pageup", "mod-cmd-right", "mod-cmd-up", "mod-down", "mod-end", "mod-equal", "mod-f", "mod-home", "mod-left", "mod-leftbracket", "mod-pagedown", "mod-pageup", "mod-period", "mod-quote", "mod-return", "mod-right", "mod-rightbracket", "mod-s", "mod-semicolon", "mod-shift-cmd-down", "mod-shift-cmd-h", "mod-shift-cmd-j", "mod-shift-cmd-k", "mod-shift-cmd-l", "mod-shift-cmd-left", "mod-shift-cmd-right", "mod-shift-cmd-up", "mod-shift-comma", "mod-shift-down", "mod-shift-h", "mod-shift-i", "mod-shift-j", "mod-shift-k", "mod-shift-l", "mod-shift-left", "mod-shift-pagedown", "mod-shift-pageup", "mod-shift-period", "mod-shift-right", "mod-shift-s", "mod-shift-slash", "mod-shift-tab", "mod-shift-u", "mod-shift-up", "mod-shift-v", "mod-tab", "mod-up", "mod-v", "mod-w"]
-[layout]
-default_column_width = 0.66
-preset_column_widths = [0.5, 0.66, 1.0]
-center_focused_column = "on-overflow"
-always_center_single_column = true
-default_column_display = "normal"
-outer_top_gap = 16.0
-outer_bottom_gap = 16.0
-outer_left_gap = 24.0
-outer_right_gap = 24.0
-gaps = 24.0
-
-[decorations.borders]
-enabled = false
-inactive_dim = 0.1
-
-[overview]
-search_bar = true
-
-[menu_bar]
-enabled = true
-show = "current"
-columns = false
-inactive_style = "filled"
-indicator = "dot"
-workspace_style = "name"
+mod = "ctrl+alt+lshift"
+disabled_keys = ["mod-1", "mod-2", "mod-3", "mod-4", "mod-5", "mod-6", "mod-7", "mod-8", "mod-9", "mod-c", "mod-cmd-1", "mod-cmd-2", "mod-cmd-3", "mod-cmd-4", "mod-cmd-5", "mod-cmd-6", "mod-cmd-7", "mod-cmd-8", "mod-cmd-9", "mod-cmd-down", "mod-cmd-end", "mod-cmd-h", "mod-cmd-home", "mod-cmd-i", "mod-cmd-j", "mod-cmd-k", "mod-cmd-l", "mod-cmd-left", "mod-cmd-pagedown", "mod-cmd-pageup", "mod-cmd-right", "mod-cmd-u", "mod-cmd-up", "mod-down", "mod-end", "mod-equal", "mod-f", "mod-grave", "mod-h", "mod-home", "mod-i", "mod-j", "mod-k", "mod-l", "mod-left", "mod-leftbracket", "mod-minus", "mod-o", "mod-p", "mod-pagedown", "mod-pageup", "mod-period", "mod-quote", "mod-r", "mod-return", "mod-right", "mod-rightbracket", "mod-s", "mod-semicolon", "mod-shift-comma", "mod-shift-slash", "mod-tab", "mod-u", "mod-up", "mod-v", "mod-w"]
 
 [keys]
-alt-ctrl-q = "close-window"
-"alt-ctrl-ö" = "consume-or-expel-window left"
-"alt-ctrl-ä" = "consume-or-expel-window right"
-alt-ctrl-j = "focus-window-or-workspace down"
-alt-ctrl-k = "focus-window-or-workspace up"
-alt-cmd-ctrl-j = "move-window-or-to-workspace down"
-alt-cmd-ctrl-k = "move-window-or-to-workspace up"
-alt-cmd-ctrl-i = "move-column-to-monitor up"
-alt-cmd-ctrl-m = "move-column-to-monitor down"
-alt-ctrl-i = "focus-monitor up"
-alt-ctrl-m = "focus-monitor down"
-alt-ctrl-n = "focus-workspace down"
-alt-ctrl-u = "focus-workspace up"
-alt-cmd-ctrl-n = "move-column-to-workspace down"
-alt-cmd-ctrl-u = "move-column-to-workspace up"
-"alt-ctrl-+" = "set-column-width +10%"
-alt-ctrl-minus = "set-column-width -10%"
-"alt-cmd-ctrl-+" = "set-window-height +10%"
-alt-cmd-ctrl-minus = "set-window-height -10%"
-alt-cmd-ctrl-a = "toggle-floating"
-alt-ctrl-x = "toggle-scratchpad"
-alt-cmd-ctrl-x = "toggle-scratchpad-window"
-alt-ctrl-a = "activate-floating"
-alt-ctrl-0 = "toggle-cheatsheet"
-alt-cmd-ctrl-r = "cycle-width previous"
 
 [input]
 scroll_gestures = true
 scroll_gesture_fingers = 3
+scroll_gesture_modifier = "none"
+haptics = false
+scroll_gesture_snap = true
 
-[animation]
-enabled = true
+[decorations.borders]
+enabled = false
+inactive_dim = 0.0
+
+[overview]
+search_bar = false
+window_previews = false
+
+[layout]
+default_column_width = 0.66
+center_focused_column = "on-overflow"
+always_center_single_column = true
+default_column_display = "normal"
+preset_column_widths = [0.5, 0.66]
+outer_left_gap = 24.0
+outer_right_gap = 24.0
+outer_top_gap = 24.0
+outer_bottom_gap = 24.0
+reserved_top = 0.0
+gaps = 24.0
+
+[menu_bar]
+columns = false

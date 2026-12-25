@@ -1,13 +1,17 @@
 {
+  flake.modules.darwin.ghostty = {
+    homebrew.casks = [ "ghostty" ];
+  };
+
   flake.modules.homeManager.ghostty = { pkgs, ... }: {
     programs.ghostty = {
       enable = true;
-      package = pkgs.ghostty-bin;
+      package = null;
       settings = {
         font-size = 14;
         font-family = "Maple Mono";
-        background-opacity = 0.975;
-        background-blur = 20;
+        theme = "light:Gruvbox Material Light,dark:Gruvbox Material Dark";
+        font-thicken = true;
         confirm-close-surface = false;
         shell-integration-features = "ssh-env,ssh-terminfo";
         quick-terminal-position = "center";
@@ -41,6 +45,10 @@
           "super+digit_7=text:\\x1b7"
           "super+digit_8=text:\\x1b8"
           "super+digit_9=text:\\x1b9"
+
+          "super+shift+r=text:\\x1bR"
+          "super+shift+s=text:\\x1bS"
+          "super+shift+e=text:\\x1bE"
         ];
       };
     };

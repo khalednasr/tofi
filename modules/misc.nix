@@ -4,6 +4,10 @@
     system.defaults.dock.show-recents = false;
 
     homebrew.casks = [
+      "hammerspoon/tap/hammerspoon2"
+      # "rectangle"
+      # "multitouch"
+      "unsloth"
       "tailscale-app"
       "kicad"
       "steam"

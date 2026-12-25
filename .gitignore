@@ -1,1 +1,5 @@
+node_modules/
+hammerspoon.d.ts
+compiled/
 .DS_Store
+.direnv/
